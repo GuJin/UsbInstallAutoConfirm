@@ -1,5 +1,7 @@
 # USB 安装自动确认
 
+[简体中文](README.md) | [English](README.en.md)
+
 一个用于 Android 真机开发的小工具：在小米设备上通过 ADB 或 Android Studio 安装应用时，自动点击“USB安装提示”中的“继续安装”。
 
 开启无障碍服务后即可使用，无需逐次手动确认，也无需保持应用页面打开。
