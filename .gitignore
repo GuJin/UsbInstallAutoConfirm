@@ -1,0 +1,30 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+**/local.properties
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local credentials and signing material
+signing.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Generated packages and diagnostics
+*.apk
+*.aab
+*.apks
+*.idsig
+*.hprof
+captures/
